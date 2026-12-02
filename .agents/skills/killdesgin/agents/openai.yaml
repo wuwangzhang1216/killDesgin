@@ -1,0 +1,4 @@
+interface:
+  display_name: "killDesgin"
+  short_description: "高端 Web 设计工作流，自动分流、协调设计决策、截图审查并迭代"
+  default_prompt: "用 $killdesgin 设计或打磨当前项目，按主要用户任务选择设计方法，并用截图审查交付效果。"
